@@ -4,7 +4,7 @@
 Glioblastoma is the most aggressive type of brain cancer. Doctors check a genetic marker called MGMT to decide whether the chemotherapy drug temozolomide is likely to help. At present this needs a tissue sample and a lab test that can take weeks, which delays treatment decisions. Predicting MGMT status from routine MRI scans could give a much faster answer, but only if we can trust the prediction.
 
 ## What this project does
-This pilot tests whether a deep learning model can predict MGMT status from MRI scans and also say "uncertain – refer to lab" when its prediction should not be trusted.
+This pilot tests whether a deep learning model can predict MGMT status from MRI scans and also say "uncertain, refer to lab" when its prediction should not be trusted.
 
 ## Method
 1. Data: RSNA-MICCAI Brain Tumor Radiogenomic Classification (Kaggle, 2021), 582 patients, FLAIR sequence.
